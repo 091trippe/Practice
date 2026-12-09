@@ -1,0 +1,17 @@
+test_discount_over_100 (test_order_service.TestOrderService.test_discount_over_100)
+Некоректні дані: знижка 120% → помилка. ... ok
+test_negative_amount (test_order_service.TestOrderService.test_negative_amount)
+Некоректні дані: сума -100 грн → помилка. ... ok
+test_negative_discount (test_order_service.TestOrderService.test_negative_discount)
+Некоректні дані: знижка -5% → помилка. ... ok
+test_regular_calculation (test_order_service.TestOrderService.test_regular_calculation)
+Звичайний розрахунок: 1200 грн, 10% → 1080 грн. ... ok
+test_text_input (test_order_service.TestOrderService.test_text_input)
+Текст із полів: «1200» і «10» → 1080; «абв» → помилка. ... ok
+test_zero_discount (test_order_service.TestOrderService.test_zero_discount)
+Нульова знижка: 1200 грн, 0% → 1200 грн. ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
